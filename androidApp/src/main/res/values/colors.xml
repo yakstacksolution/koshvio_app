@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash background: white, matching the logo's own background so the
+         system splash and the Compose splash read as one continuous screen. -->
+    <color name="splash_background">#FFFFFFFF</color>
+</resources>
